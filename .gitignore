@@ -1,0 +1,15 @@
+# Ignore Python virtual env
+backend/.venv
+backend/__pycache__
+backend/.python-version
+backend/.env
+backend/uv.lock
+
+# Ignore Node dependencies
+frontend/node_modules
+frontend/.next
+frontend/.turbo
+frontend/.env.local
+
+# Ignore OS files
+.DS_Store
