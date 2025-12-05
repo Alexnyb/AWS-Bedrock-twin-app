@@ -40,7 +40,7 @@ export default function Twin() {
         setIsLoading(true);
 
         try {
-            const response = await fetch('http://localhost:8000/chat', {
+            const response = await fetch('https://54dqyp2ft5.execute-api.us-east-2.amazonaws.com/', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -113,9 +113,8 @@ export default function Twin() {
                 {messages.map((message) => (
                     <div
                         key={message.id}
-                        className={`flex gap-3 ${
-                            message.role === 'user' ? 'justify-end' : 'justify-start'
-                        }`}
+                        className={`flex gap-3 ${message.role === 'user' ? 'justify-end' : 'justify-start'
+                            }`}
                     >
                         {message.role === 'assistant' && (
                             <div className="flex-shrink-0">
@@ -126,17 +125,15 @@ export default function Twin() {
                         )}
 
                         <div
-                            className={`max-w-[70%] rounded-lg p-3 ${
-                                message.role === 'user'
+                            className={`max-w-[70%] rounded-lg p-3 ${message.role === 'user'
                                     ? 'bg-slate-700 text-white'
                                     : 'bg-white border border-gray-200 text-gray-800'
-                            }`}
+                                }`}
                         >
                             <p className="whitespace-pre-wrap">{message.content}</p>
                             <p
-                                className={`text-xs mt-1 ${
-                                    message.role === 'user' ? 'text-slate-300' : 'text-gray-500'
-                                }`}
+                                className={`text-xs mt-1 ${message.role === 'user' ? 'text-slate-300' : 'text-gray-500'
+                                    }`}
                             >
                                 {message.timestamp.toLocaleTimeString()}
                             </p>

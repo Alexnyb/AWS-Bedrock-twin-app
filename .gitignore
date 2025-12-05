@@ -13,3 +13,7 @@ frontend/.env.local
 
 # Ignore OS files
 .DS_Store
+
+
+lambda-deployment.zip
+lambda-package/

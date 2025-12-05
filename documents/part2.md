@@ -784,7 +784,18 @@ This method is more reliable for larger packages and slower internet connections
    - Integration type: **Lambda**
    - Lambda function: Select `twin-api` from the dropdown
    - API name: `twin-api-gateway`
-   - Click **Next**
+   - Before Click **Next**
+   Integrations (1) Info
+Specify the backend services that your API will communicate with. These are called integrations. For a Lambda integration, API Gateway invokes the Lambda function and responds with the response from the function. For an HTTP integration, API Gateway sends the request to the URL that you specify and returns the response from the URL.
+
+
+Lambda
+AWS Region
+
+us-east-2
+Lambda function
+arn:aws:lambda:us-east-2:7367256280:function:twin-api
+
 
 ### Step 2: Configure Routes
 

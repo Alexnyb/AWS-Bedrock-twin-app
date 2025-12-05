@@ -104,6 +104,7 @@ That last entry was a catch by student Andy C (thanks once again Andy) - without
 1. Sign out from the root account
 2. Sign back in as `aiengineer` with your IAM credentials
 
+
 ## Part 2: Request Access to Nova Models
 
 ### Step 1: Navigate to Bedrock
@@ -111,6 +112,36 @@ That last entry was a catch by student Andy C (thanks once again Andy) - without
 1. In AWS Console, search for **Bedrock**
 2. Click **Amazon Bedrock** service
 3. Make sure you're in the same region as your Lambda (check top-right corner)
+
+## New version is here
+The process has moved from an opt-in model (manual request) to an opt-out model (automatic, controlled by IAM).
+Step 1: Navigate to Bedrock (Unchanged)
+
+    In the AWS Console, search for and click Amazon Bedrock.
+
+    Make sure you're in the same region as your Lambda (check top-right corner).
+
+Step 2: Access is Now Automatic (Change)
+
+    The models are already enabled. For models like Nova Micro, Nova Lite, and Nova Pro, AWS automatically grants access to your account as soon as the model is launched in a region or the first time it is invoked.
+
+    You no longer need to look for the Model access link or click Request model access.
+
+Step ⚡ Step 3: Verify and Invoke (New Focus)
+
+You can go directly to the Model catalog or the Playgrounds to start using the models, or invoke them via the API.
+
+    In the Console:
+
+        In the left sidebar, click Model catalog (under Foundation models).
+
+        Find Amazon Nova and select the model (Micro, Lite, or Pro).
+
+        Click Open in Playground to verify it is available for use.
+
+    Via API/Code:
+
+        Ensure your Lambda's IAM Role has the necessary permissions (e.g., bedrock:InvokeModel). If the role has the AmazonBedrockFullAccess or AmazonBedrockInvokeModel policy, it can start using the Nova models immediately.
 
 ### Step 2: Request Model Access
 
